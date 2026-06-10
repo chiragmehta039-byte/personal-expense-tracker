@@ -1,0 +1,19 @@
+{
+  "expenses": [
+    {
+      "id": "1",
+      "title": "Groceries",
+      "amount": 2500,
+      "category": "Food",
+      "date": "2026-06-10"
+    },
+    {
+      "title": "Demo",
+      "amount": 1200,
+      "category": "oil",
+      "date": "2026-06-10",
+      "id": "_kkLNuShMyA"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
